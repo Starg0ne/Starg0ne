@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="190" height="52" viewBox="0 0 190 52" role="img">
+<defs>
+  <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#e0558a"/><stop offset="0.55" stop-color="#8a3fa0"/><stop offset="1" stop-color="#a02040"/>
+  </linearGradient>
+  <linearGradient id="gradH" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#e0558a"/><stop offset="0.5" stop-color="#c43c6e"/><stop offset="1" stop-color="#8a3fa0"/>
+  </linearGradient>
+  <radialGradient id="blobRose"><stop offset="0" stop-color="#e0558a" stop-opacity="0.55"/><stop offset="1" stop-color="#e0558a" stop-opacity="0"/></radialGradient>
+  <radialGradient id="blobPurple"><stop offset="0" stop-color="#8a3fa0" stop-opacity="0.5"/><stop offset="1" stop-color="#8a3fa0" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+    <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.035"/>
+  </pattern>
+</defs>
+<style>
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; } }</style>
+<rect x="1" y="1" width="188" height="50" rx="26" fill="#0d0b10" stroke="url(#grad)" stroke-width="2"/>
+<text x="95" y="33" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#e8e0f0">Email <tspan fill="#e0558a">→</tspan></text>
+</svg>
